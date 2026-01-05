@@ -1,0 +1,14 @@
+{
+    "name": "StaticPage",
+    "alias": "static-page",
+    "description": "Static pages management module",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "App\\Modules\\StaticPage\\Providers\\StaticPageModuleServiceProvider"
+    ],
+    "aliases": {},
+    "files": [],
+    "requires": []
+}
+
