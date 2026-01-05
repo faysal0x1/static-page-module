@@ -2,7 +2,7 @@
     "name": "faysal0x1/static-page-module",
     "description": "Static page CMS module for Laravel.",
     "type": "laravel-module",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "license": "MIT",
     "keywords": [
         "laravel",
@@ -22,11 +22,7 @@
     "autoload": {
         "psr-4": {
             "App\\Modules\\StaticPage\\": ""
-        },
-        "classmap": [
-            "database/seeders",
-            "database/factories"
-        ]
+        }
     },
     "autoload-dev": {
         "psr-4": {
